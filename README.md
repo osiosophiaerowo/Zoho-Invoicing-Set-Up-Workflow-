@@ -175,13 +175,16 @@ Note: Includes 10% agency markup on applicable expenses as per agreement.
 ## Supporting Documents
 
 ### Final Project Invoice
-![Final Invoice](./assets/final-invoice.png)
+
+<img width="724" height="556" alt="Zoho Invoice" src="https://github.com/user-attachments/assets/8a2a949b-878b-440d-a7bc-a339dc5aec72" />
 
 ### Recurring Invoice (Auto-Generated)
-![Recurring Invoice](./assets/recurring-invoice.png)
+
+<img width="716" height="410" alt="Recurring Invoice Preset" src="https://github.com/user-attachments/assets/9fd19e50-7355-40d9-b02b-f32139101448" />
 
 ### Automated Email Notification
-![Recurring Email Notification](./assets/recurring-email.png)
+
+<img width="993" height="600" alt="Recurring Invoice Mail" src="https://github.com/user-attachments/assets/25e1861a-b6b1-4838-a054-8e1bc638147f" />
 
 ---
 
